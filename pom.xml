@@ -51,22 +51,22 @@
       <dependency>
         <groupId>com.microsoft.kiota</groupId>
         <artifactId>microsoft-kiota-abstractions</artifactId>
-        <version>1.10.5</version>
+        <version>1.11.1</version>
       </dependency>
       <dependency>
         <groupId>com.microsoft.kiota</groupId>
         <artifactId>microsoft-kiota-http-okHttp</artifactId>
-        <version>1.10.5</version>
+        <version>1.11.1</version>
       </dependency>
       <dependency>
         <groupId>com.microsoft.kiota</groupId>
         <artifactId>microsoft-kiota-serialization-json</artifactId>
-        <version>1.10.5</version>
+        <version>1.11.1</version>
       </dependency>
       <dependency>
         <groupId>com.nimbusds</groupId>
         <artifactId>oauth2-oidc-sdk</artifactId>
-        <version>11.39</version>
+        <version>11.39.1</version>
       </dependency>
       <dependency>
         <groupId>jakarta.annotation</groupId>
@@ -110,7 +110,7 @@
         <plugin>
           <groupId>io.kiota</groupId>
           <artifactId>kiota-maven-plugin</artifactId>
-          <version>0.0.39</version>
+          <version>0.0.40</version>
           <executions>
             <execution>
               <goals>
@@ -120,7 +120,7 @@
           </executions>
           <configuration>
             <file>openapi.json</file>
-            <kiotaVersion>1.39.0</kiotaVersion>
+            <kiotaVersion>1.40.0</kiotaVersion>
             <namespace>com.topicus.keyhub.sdk</namespace>
             <clientClass>KeyHubClient</clientClass>
             <serializers>com.microsoft.kiota.serialization.JsonSerializationWriterFactory</serializers>
@@ -133,7 +133,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-enforcer-plugin</artifactId>
-          <version>3.7.0</version>
+          <version>3.8.0</version>
           <executions>
             <execution>
               <phase>validate</phase>
@@ -166,7 +166,7 @@
             <dependency>
               <groupId>org.codehaus.mojo</groupId>
               <artifactId>extra-enforcer-rules</artifactId>
-              <version>1.12.1</version>
+              <version>1.15.0</version>
             </dependency>
             <dependency>
               <groupId>com.github.ferstl</groupId>
@@ -214,7 +214,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-source-plugin</artifactId>
-          <version>3.4.0</version>
+          <version>3.5.0</version>
           <inherited>true</inherited>
           <executions>
             <execution>
